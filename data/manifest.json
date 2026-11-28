@@ -2348,6 +2348,17 @@
     },
     {
       "type": "sky",
+      "date": "2026-11-26",
+      "url": "https://cdn.jsdelivr.net/gh/momentmaker/ig@latest/photos/sky/2026-11-26.jpg",
+      "w": 1200,
+      "h": 1600,
+      "color": "#282848",
+      "solstice": false,
+      "ogSha": "0d684cf4350dc8bcd3e932c1b9cd0adcaad010dd12d99d075aff9a255ccf1c72",
+      "time": "17:42"
+    },
+    {
+      "type": "sky",
       "date": "2026-11-27",
       "url": "https://cdn.jsdelivr.net/gh/momentmaker/ig@latest/photos/sky/2026-11-27.jpg",
       "w": 1200,
