@@ -2400,6 +2400,17 @@
       "solstice": false,
       "ogSha": "2aa02ead98395df1e0a96a7353264ae8937b466b07945cdac3893b30add1c3e0",
       "time": "09:48"
+    },
+    {
+      "type": "sky",
+      "date": "2026-12-01",
+      "url": "https://cdn.jsdelivr.net/gh/momentmaker/ig@latest/photos/sky/2026-12-01.jpg",
+      "w": 1200,
+      "h": 1600,
+      "color": "#2868a8",
+      "solstice": false,
+      "ogSha": "856bf79620e367172f6348ccb43ab55961a7fc5f19e435b12c6e6bdf56cee86e",
+      "time": "08:13"
     }
   ]
 }
