@@ -2433,6 +2433,17 @@
       "solstice": false,
       "ogSha": "39a574846215fa1cce4a49ceb281a6f8708dc3157416b09060be7fa751a9a06b",
       "time": "08:00"
+    },
+    {
+      "type": "sky",
+      "date": "2026-12-04",
+      "url": "https://cdn.jsdelivr.net/gh/momentmaker/ig@latest/photos/sky/2026-12-04.jpg",
+      "w": 1200,
+      "h": 1600,
+      "color": "#2868b8",
+      "solstice": false,
+      "ogSha": "0f32ce3a1844633aa59b8fb80498fadc365784f9736a7e098acef1e728462390",
+      "time": "13:06"
     }
   ]
 }
