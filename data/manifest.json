@@ -2548,12 +2548,12 @@
       "type": "sky",
       "date": "2026-12-14",
       "url": "https://cdn.jsdelivr.net/gh/momentmaker/ig@latest/photos/sky/2026-12-14.jpg",
-      "w": 1200,
-      "h": 1600,
-      "color": "#88a8d8",
+      "w": 1600,
+      "h": 1200,
+      "color": "#082888",
       "solstice": false,
-      "ogSha": "15312ebf2060e92b5b89fd223d120a212eecff8b2769f6a5b9a56fd4b5bd5cc4",
-      "time": "11:06"
+      "ogSha": "92620e6f2a6413a4fcf4865b02645196328cead5a49941cb29a72210bbb09dd1",
+      "time": "13:04"
     }
   ]
 }
