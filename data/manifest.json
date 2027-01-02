@@ -2741,6 +2741,17 @@
       "solstice": false,
       "ogSha": "ec500fad64627c673e1c09092d61ae2c95783cc324bd89398f5ef8dcc8c38f4b",
       "time": "13:08"
+    },
+    {
+      "type": "sky",
+      "date": "2027-01-02",
+      "url": "https://cdn.jsdelivr.net/gh/momentmaker/ig@latest/photos/sky/2027-01-02.jpg",
+      "w": 1200,
+      "h": 1600,
+      "color": "#687888",
+      "solstice": false,
+      "ogSha": "0ade4f79ea9dc7f0b6a76b21878c511ba02a68498ff336f1b6f7dfceae8c9194",
+      "time": "10:53"
     }
   ]
 }
